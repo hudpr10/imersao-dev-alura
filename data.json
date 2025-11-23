@@ -1,0 +1,340 @@
+[
+  {
+    "name": "Hollow Knight: Silksong",
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "description": "Descubra um reino vasto e amaldiçoado em Hollow Knight: Silksong! Explore, lute e sobreviva enquanto você ascende ao pico de uma terra governada pela seda e por canções.",
+    "link": "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1756994410",
+    "tags": ["metroidvania", "indie", "ação", "aventura"]
+  },
+  {
+    "name": "Clair Obscur: Expedition 33",
+    "developer": "Sandfall Interactive",
+    "publisher": "Kepler Interactive",
+    "description": "Conduza os membros da Expedição 33 em uma missão para destruir a Artífice para que ela nunca mais possa pintar a morte. Explore um mundo inspirado na Belle Époque da França e enfrente inimigos únicos neste RPG em turnos com mecânicas em tempo real.",
+    "link": "https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1762765069",
+    "tags": ["rpg", "turnos", "fantasia", "indie"]
+  },
+  {
+    "name": "Death Stranding 2: On the Beach",
+    "developer": "Kojima Productions/Sony Interactive Entertainment",
+    "publisher": "Sony Interactive Entertainment",
+    "description": "Sam retorna em Death Stranding 2: On The Beach para enfrentar um mundo fragmentado e cheio de incertezas. Em meio a ameaças sobrenaturais e paisagens desconhecidas, cada passo define o destino da humanidade.",
+    "link": "https://www.playstation.com/pt-br/games/death-stranding-2-on-the-beach/",
+    "image": "https://preview.redd.it/death-stranding-2-on-the-beach-new-key-art-screenshots-v0-ma6gxqcarzne1.jpeg?format=pjpg&auto=webp&s=72b4c0c8d81d261c2604e1b7d79cba826bc7b3a2",
+    "tags": ["AAA", "ação", "aventura", "mundo aberto"]
+  },
+  {
+    "name": "Donkey Kong Bananza",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "description": "Acompanhe Donkey Kong em uma nova aventura de ação de plataforma 3D em um vasto mundo subterrâneo, onde a destruição do ambiente é a chave para o progresso. (Principalmente lançado para **Nintendo Switch 2**).",
+    "link": "https://www.nintendo.com/pt-br/store/products/donkey-kong-bananza-switch-2/?srsltid=AfmBOopnTtYuNsjLKaM-NgNiUvCu3l-vqg1osWytLclj2llHj8GFG38V",
+    "image": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_656/b_white/f_auto/q_auto/store/software/switch2/70010000096809/0f79806f85527e28fb022c09842f0582428858f4da200ba5d9ac7d895bb82843",
+    "tags": ["AAA", "plataforma", "ação", "aventura"]
+  },
+  {
+    "name": "Hades II",
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "description": "Como a Princesa imortal do Submundo, explore um mundo mítico maior e mais profundo, derrotando as forças do Titã do Tempo nesta sequência mágica do premiado roguelike de exploração de masmorras.",
+    "link": "https://store.steampowered.com/app/1145350/Hades_II/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1759973532",
+    "tags": ["roguelike", "indie", "ação", "mitologia"]
+  },
+  {
+    "name": "Kingdom Come: Deliverance II",
+    "developer": "Warhorse Studios",
+    "publisher": "Deep Silver",
+    "description": "Viva uma aventura épica de RPG na Boêmia do século XV. Jogue como Henry, um jovem ferreiro, e experimente uma história de vingança e autodescoberta com combate realista e um mundo aberto.",
+    "link": "https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/f8884e57aefdb1eb25e4094cb0afccb7ef14b80c/header_alt_assets_5.jpg?t=1762876539",
+    "tags": ["rpg", "mundo aberto", "medieval", "realista"]
+  },
+  {
+    "name": "Astro Bot",
+    "developer": "Team Asobi",
+    "publisher": "Sony Interactive Entertainment",
+    "description": "Junte-se ao Astro em uma aventura espacial para resgatar sua tripulação de bots espalhada por várias galáxias, em um jogo de plataforma 3D que celebra a história do PlayStation.",
+    "link": "https://www.playstation.com/pt-br/games/astro-bot/",
+    "image": "https://upload.wikimedia.org/wikipedia/pt/5/5c/Astro_Bot.webp",
+    "tags": ["AAA", "plataforma", "aventura", "familia"]
+  },
+  {
+    "name": "Balatro",
+    "developer": "LocalThunk",
+    "publisher": "Playstack",
+    "description": "Um construtor de baralhos roguelike hipnotizante onde você joga mãos de pôquer ilegais, descobre coringas que mudam o jogo e aciona combos ultrajantes e cheios de adrenalina.",
+    "link": "https://store.steampowered.com/app/2379780/Balatro/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1762516142",
+    "tags": ["roguelike", "indie", "estratégia", "cartas"]
+  },
+  {
+    "name": "Black Myth: Wukong",
+    "developer": "Game Science",
+    "publisher": "Game Science",
+    "description": "Embarque em uma jornada como o Predestinado para se aventurar pelos desafios e maravilhas à frente, para desvendar a verdade obscurecida sob o véu de uma gloriosa lenda do passado.",
+    "link": "https://store.steampowered.com/app/2358720/Black_Myth_Wukong/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+    "tags": ["AAA", "rpg", "ação", "soulslike", "mitologia"]
+  },
+  {
+    "name": "Elden Ring Shadow of the Erdtree",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "description": "Descubra uma nova história na Terra das Sombras, cheia de mistérios, masmorras perigosas e novos inimigos, armas e equipamentos.",
+    "link": "https://store.steampowered.com/app/2778580/ELDEN_RING_Shadow_of_the_Erdtree/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2778580/header.jpg?t=1763403045",
+    "tags": ["AAA", "rpg", "soulslike", "mundo aberto", "fantasia"]
+  },
+  {
+    "name": "Final Fantasy VII Rebirth",
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "description": "A segunda parte do projeto de remake de FINAL FANTASY VII. Cloud e seus companheiros escapam de Midgar e embarcam em uma jornada pelo planeta.",
+    "link": "https://store.steampowered.com/app/2909400/FINAL_FANTASY_VII_REBIRTH/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg?t=1762274642",
+    "tags": ["AAA", "rpg", "ação", "fantasia"]
+  },
+  {
+    "name": "Metaphor: ReFantazio",
+    "developer": "Studio Zero",
+    "publisher": "Atlus",
+    "description": "Enfrente seus medos e recupere o futuro neste RPG de fantasia em grande escala dos criadores de Persona 3, 4 e 5.",
+    "link": "https://store.steampowered.com/app/2679460/Metaphor_ReFantazio/",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg?t=1759872361",
+    "tags": ["AAA", "rpg", "turnos", "fantasia"]
+  },
+  {
+    "name": "Starfield",
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "description": "Um épico RPG de ficção científica que se passa no espaço, permitindo aos jogadores explorar milhares de planetas, construir naves e se envolver em combate espacial e terrestre.",
+    "tags": ["AAA", "RPG", "Sci-Fi", "Mundo Aberto", "Exploração"],
+    "link": "https://store.steampowered.com/app/1716740/Starfield/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1716740/header.jpg"
+  },
+  {
+    "name": "Cyberpunk 2077: Phantom Liberty",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "description": "Uma expansão massiva de espionagem e suspense para Cyberpunk 2077, apresentando uma nova área perigosa em Night City e um elenco de personagens complexos.",
+    "tags": ["RPG", "Ação", "Ficção Científica", "Expansão"],
+    "link": "https://store.steampowered.com/app/2138330/Cyberpunk_2077_Phantom_Liberty/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2138330/header.jpg"
+  },
+  {
+    "name": "Marvel's Spider-Man 2",
+    "developer": "Insomniac Games",
+    "publisher": "Sony Interactive Entertainment",
+    "description": "Sequência de ação e aventura onde Peter Parker e Miles Morales enfrentam o vilão Kraven e o simbionte Venom na cidade de Nova York.",
+    "tags": ["Ação", "Aventura", "Super-Heróis", "Exclusivo"],
+    "link": "https://www.playstation.com/pt-br/games/marvels-spider-man-2/",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/MarvelsSpiderMan2.jpg"
+  },
+  {
+    "name": "Dragon's Dogma 2",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "description": "Um RPG de ação single-player e baseado em narrativa, onde o jogador assume o papel do 'Arisen' em um vasto mundo de fantasia aberto.",
+    "tags": ["RPG", "Ação", "Fantasia", "Mundo Aberto"],
+    "link": "https://store.steampowered.com/app/2054970/Dragons_Dogma_2/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2054970/header.jpg"
+  },
+  {
+    "name": "Helldivers 2",
+    "developer": "Arrowhead Game Studios",
+    "publisher": "Sony Interactive Entertainment",
+    "description": "Um shooter cooperativo em terceira pessoa intenso onde os jogadores lutam pela Super Terra contra hordas alienígenas em missões estratégicas.",
+    "tags": ["Tiro", "Cooperativo", "Terceira Pessoa", "Serviço"],
+    "link": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/553850/header.jpg"
+  },
+  {
+    "name": "Palworld",
+    "developer": "Pocketpair",
+    "publisher": "Pocketpair",
+    "description": "Um jogo de sobrevivência de mundo aberto onde os jogadores coletam criaturas misteriosas, as 'Pals', e as utilizam para combate, construção e trabalho.",
+    "tags": ["Sobrevivência", "Coleta de Monstros", "Mundo Aberto", "Crafting"],
+    "link": "https://store.steampowered.com/app/1621000/Palworld/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1621000/header.jpg"
+  },
+  {
+    "name": "Like a Dragon: Infinite Wealth",
+    "developer": "Ryu Ga Gotoku Studio",
+    "publisher": "Sega",
+    "description": "Oitavo jogo principal da série Yakuza, seguindo Ichiban Kasuga e Kazuma Kiryu em uma jornada épica com elementos de RPG de turno e drama japonês.",
+    "tags": ["JRPG", "Ação", "Comédia", "Turnos"],
+    "link": "https://store.steampowered.com/app/2072450/Like_a_Dragon_Infinite_Wealth/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2072450/header.jpg"
+  },
+  {
+    "name": "Prince of Persia: The Lost Crown",
+    "developer": "Ubisoft Montpellier",
+    "publisher": "Ubisoft",
+    "description": "Um retorno vibrante à franquia em um jogo de ação e aventura de plataforma 2D no estilo Metroidvania, com foco em combate rápido e poderes temporais.",
+    "tags": ["Plataforma", "Ação", "Metroidvania", "Fantasia"],
+    "link": "https://store.steampowered.com/app/2069790/Prince_of_Persia_The_Lost_Crown/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2496350/header.jpg"
+  },
+  {
+    "name": "Tekken 8",
+    "developer": "Bandai Namco Studios",
+    "publisher": "Bandai Namco Entertainment",
+    "description": "O mais recente título da aclamada série de jogos de luta 3D, focado em agressividade e destruição ambiental com gráficos de nova geração.",
+    "tags": ["Luta", "E-Sports", "Ação", "Arcade"],
+    "link": "https://store.steampowered.com/app/1778820/Tekken_8/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1778820/header.jpg"
+  },
+  {
+    "name": "Persona 3 Reload",
+    "developer": "Atlus",
+    "publisher": "Sega",
+    "description": "Um remake completo do RPG clássico Persona 3, apresentando gráficos e jogabilidade modernos, mantendo a história sobre a Dark Hour e os Personas.",
+    "tags": ["JRPG", "Simulação", "Remake", "Anime"],
+    "link": "https://store.steampowered.com/app/2165790/Persona_3_Reload/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2165790/header.jpg"
+  },
+  {
+    "name": "Suicide Squad: Kill the Justice League",
+    "developer": "Rocksteady Studios",
+    "publisher": "Warner Bros. Games",
+    "description": "Um shooter de ação e aventura focado em quatro supervilões da DC forçados a caçar a Liga da Justiça, que foi corrompida por Brainiac.",
+    "tags": ["Ação", "Tiro", "Cooperativo", "Serviço"],
+    "link": "https://store.steampowered.com/app/315210/Suicide_Squad_Kill_the_Justice_League/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/315210/header.jpg"
+  },
+  {
+    "name": "Senua's Saga: Hellblade II",
+    "developer": "Ninja Theory",
+    "publisher": "Xbox Game Studios",
+    "description": "A continuação da jornada de Senua, uma guerreira celta lutando contra os horrores da escuridão e da psicose na Islândia do século X.",
+    "tags": ["Ação", "Aventura", "Cinematográfico", "Psicológico"],
+    "link": "https://www.xbox.com/pt-BR/games/store/senuas-saga-hellblade-ii/9P7B8W9W1B1S",
+    "image": "https://assets.xboxservices.com/assets/61/99/61994189-7433-462a-a54b-e6cadb25065a.jpg?n=Senua-s-Saga-Hellblade-II_Feature-Image-Priority-Full-Width-0_1083x609.jpg"
+  },
+  {
+    "name": "Paper Mario: The Thousand-Year Door (Remake)",
+    "developer": "Intelligent Systems",
+    "publisher": "Nintendo",
+    "description": "Um remake do clássico RPG de GameCube, apresentando gráficos atualizados e o carismático combate baseado em turnos de Paper Mario.",
+    "tags": ["RPG", "Turnos", "Remake", "Plataforma"],
+    "link": "https://www.nintendo.com/pt-br/store/products/paper-mario-the-thousand-year-door-switch/",
+    "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_auto/c_scale,w_1200/v1/ncom/en_US/games/switch/p/paper-mario-the-thousand-year-door-switch/hero"
+  },
+  {
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "developer": "GSC Game World",
+    "publisher": "GSC Game World",
+    "description": "Um imersivo FPS de sobrevivência em um mundo aberto pós-apocalíptico na Zona de Exclusão de Chornobyl, conhecida como a Zona.",
+    "tags": ["FPS", "Sobrevivência", "Horror", "Pós-apocalíptico"],
+    "link": "https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1643320/header.jpg"
+  },
+  {
+    "name": "Star Wars Outlaws",
+    "developer": "Massive Entertainment",
+    "publisher": "Ubisoft",
+    "description": "O primeiro jogo Star Wars de mundo aberto, seguindo a vigarista Kay Vess enquanto ela tenta realizar um dos maiores assaltos da Orla Exterior.",
+    "tags": ["Ação", "Aventura", "Mundo Aberto", "Sci-Fi", "AAA"],
+    "link": "https://www.ubisoft.com/en-us/game/star-wars-outlaws",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202404/0409/a647227b336e374526733d753933a5323eb6134f5133273c.jpg"
+  },
+  {
+    "name": "The Legend of Zelda: Tears of the Kingdom",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "description": "A continuação direta de Breath of the Wild, onde Link explora o vasto reino de Hyrule e ilhas misteriosas flutuando no céu.",
+    "tags": ["Aventura", "Sandbox", "Exclusivo", "Mundo Aberto"],
+    "link": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
+    "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_auto/c_scale,w_1200/v1/ncom/en_US/games/switch/t/the-legend-of-zelda-tears-of-the-kingdom-switch/hero"
+  },
+  {
+    "name": "Diablo IV",
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "description": "Um RPG de ação isométrico com foco em loot, combates intensos e o retorno de Lilith ao santuário, mergulhando na fantasia sombria.",
+    "tags": ["RPG de Ação", "Loot", "Fantasia Sombria", "Online"],
+    "link": "https://us.shop.battle.net/pt-br/product/diablo-iv",
+    "image": "https://blz-contentstack-images.blizzard.com/v3/assets/blt77f4425de611b362/blt6d7b0fd823344652/6399037265155323133b3b5b/d4-open-graph-1200x630.jpg"
+  },
+  {
+    "name": "Lies of P",
+    "developer": "Round8 Studio",
+    "publisher": "Neowiz",
+    "description": "Um RPG de ação desafiador no estilo Soulslike, reimaginando a história de Pinóquio em um cenário steampunk sombrio e cruel.",
+    "tags": ["Soulslike", "Ação", "Fantasia Sombria", "Indie"],
+    "link": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1627720/header.jpg"
+  },
+  {
+    "name": "Alan Wake 2",
+    "developer": "Remedy Entertainment",
+    "publisher": "Epic Games Publishing",
+    "description": "Um jogo de survival horror psicológico onde os jogadores alternam entre o escritor Alan Wake e a agente do FBI Saga Anderson em dois mundos distintos.",
+    "tags": [
+      "Survival Horror",
+      "Thriller",
+      "Terceira Pessoa",
+      "Cinematográfico"
+    ],
+    "link": "https://store.epicgames.com/pt-BR/p/alan-wake-2",
+    "image": "https://cdn1.epicgames.com/offer/5cb633686a3644618a5d713b9375a619/EGS_AlanWake2_RemedyEntertainment_S1_2560x1440-85f0376a1e12229505f5e2364b2a1144"
+  },
+  {
+    "name": "Forza Motorsport",
+    "developer": "Turn 10 Studios",
+    "publisher": "Xbox Game Studios",
+    "description": "O reboot da aclamada série de simulação de corrida, apresentando física de nova geração e centenas de carros detalhados em circuitos dinâmicos.",
+    "tags": ["Corrida", "Simulação", "Esportes", "Automobilismo"],
+    "link": "https://www.xbox.com/pt-BR/games/forza-motorsport",
+    "image": "https://assets.xboxservices.com/assets/a3/d8/a3d8223d-344c-48a6-a302-f02b388deb08.jpg?n=Forza-Motorsport_Feature-Image-Priority-Full-Width-0_1083x609.jpg"
+  },
+  {
+    "name": "Hi-Fi Rush",
+    "developer": "Tango Gameworks",
+    "publisher": "Bethesda Softworks",
+    "description": "Um jogo de ação rítmica onde o mundo e o combate se sincronizam com a música, seguindo um herói que luta contra um megacorporação tecnológica.",
+    "tags": ["Ação Rítmica", "Plataforma", "Indie", "Comédia"],
+    "link": "https://store.steampowered.com/app/1817230/HiFi_Rush/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1817230/header.jpg"
+  },
+  {
+    "name": "Sea of Stars",
+    "developer": "Sabotage Studio",
+    "publisher": "Sabotage Studio",
+    "description": "Um RPG de turno inspirado em clássicos, contando a história dos Filhos do Solstício que combinam seus poderes para deter um alquimista maligno.",
+    "tags": ["JRPG", "Pixel Art", "Indie", "Turnos"],
+    "link": "https://store.steampowered.com/app/1244090/Sea_of_Stars/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1244090/header.jpg"
+  },
+  {
+    "name": "Resident Evil 4 Remake",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "description": "Uma recriação moderna do clássico de survival horror, melhorando a jogabilidade, atualizando os gráficos e expandindo a história de Leon S. Kennedy.",
+    "tags": ["Survival Horror", "Ação", "Remake", "Terceira Pessoa"],
+    "link": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg"
+  },
+  {
+    "name": "Armored Core VI: Fires of Rubicon",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "description": "Um jogo de ação focado em combate rápido e customização profunda de mechas, onde corporações lutam pelo controle de um recurso misterioso no planeta Rubicon.",
+    "tags": ["Ação", "Mecha", "Combate Rápido", "Ficção Científica"],
+    "link": "https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1888160/header.jpg"
+  },
+  {
+    "name": "Street Fighter 6",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "description": "O mais novo capítulo da icônica série de luta, apresentando um novo sistema de combate, um modo história imersivo (World Tour) e novos personagens.",
+    "tags": ["Luta", "E-Sports", "Ação", "Arcade", "AAA"],
+    "link": "https://store.steampowered.com/app/1364780/Street_Fighter_6/",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/1364780/header.jpg"
+  }
+]
